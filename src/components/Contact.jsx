@@ -32,7 +32,7 @@ const handleSubmit = async (e) => {
   setStatusMessage("");
 
   try {
-    const response = await fetch("http://localhost:5001/api/contact", {
+    const response = await fetch("https://shubham-portfolio-backend-dj5t.onrender.com", {
       method: "POST",
       headers: {
         "Content-Type": "application/json",
